@@ -53,13 +53,6 @@ Open `config.js` in any text editor:
 
 ---
 
-## Connecting Your Custom Domain (`eticora.com`)
+## Connecting a Custom Domain (Optional)
 
-1. In your Vercel project dashboard, open **Settings → Domains**.
-2. Enter `eticora.com` and click **Add** (Vercel will usually prompt to also add `www.eticora.com` and redirect it—recommended).
-3. Log in to your domain registrar (where `eticora.com` is registered) and open **DNS Management**.
-4. Add the DNS records displayed by Vercel:
-   - **Root domain (`@` / `eticora.com`)**: `A` record pointing to `76.76.21.21` (or the IP shown in Vercel's Domains panel).
-   - **`www` subdomain (`www.eticora.com`)**: `CNAME` record pointing to `cname.vercel-dns.com`.
-   - *(Note: If you have existing email MX records for `@eticora.com` such as `ishmichael@eticora.com`, do NOT delete or alter your `MX` or `TXT`/SPF records—only update the `A` and `www` `CNAME` records.)*
-5. Return to Vercel **Settings → Domains** and wait for **Valid Configuration** and automatic **SSL/HTTPS certificate** provisioning (usually 5–30 minutes, up to 24 hours for global DNS propagation).
+Custom domains are not required for static Vercel deployment. If the project owner later chooses to configure a domain, follow only the DNS instructions shown in that project's Vercel dashboard. Do not copy domain-specific IP addresses or verification values from older deployments.

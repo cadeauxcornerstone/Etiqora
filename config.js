@@ -11,8 +11,6 @@ window.ETICORA_CONFIG = {
     name: "eTICORA Ltd",
     brandName: "eTICORA",
     country: "Rwanda",
-    website: "https://eticora.com",
-    websiteDisplay: "eticora.com",
     tagline: "A New Era For Every Event.",
     email: "ishmichael@eticora.com",
     phoneDisplay: "0792002934",
